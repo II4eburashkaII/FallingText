@@ -101,7 +101,7 @@ void timer(int value)
             p->y = 5;
             p->vy = -p->vy * K;
 
-            if (p->vy < STOP_SPEED_Y)
+            if (p->vy < STOP_SPEED)
             {
                 p->vy = 0;
                 p->vx = 0;
